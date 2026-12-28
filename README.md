@@ -565,6 +565,7 @@ Binary:
 - [aasm](https://github.com/aasm/aasm) — finite state machines to Ruby classes.
 - [MicroMachine](https://github.com/soveran/micromachine) — minimal Finite State Machine.
 - [Statesman](https://github.com/gocardless/statesman) — an opinionated state machine library designed to provide a robust audit trail and data integrity. It decouples the state machine logic from the underlying model and allows for easy composition with one or more model classes.
+- [Solid Objects](https://github.com/cardmagic/solid-objects-ruby) — SQL-backed virtual actors for Rails: competing commands on one record run in order, a retried command does not repeat its effects, and per-record reminders live in the app's own database.
 
 ### Syntax Highlighters
 
